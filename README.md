@@ -58,6 +58,8 @@
 
 ## 🏆 Featured Projects
 
+
+
 ### ☸️ [Notes API — DevOps Platform on AWS K3s](https://github.com/ameeradel/notes-api-devops-k3s)
 
 Production-style deployment of a containerized Node.js API on a K3s cluster hosted on AWS EC2.
@@ -102,12 +104,24 @@ A learning project taking a Node.js application from local development to deploy
 
 **Stack:** `Docker` `Docker Compose` `PostgreSQL` `NGINX` `AWS EC2` `GitHub Actions`
 
+### 🔄 [DevOps Notes App](https://github.com/ameeradel/Devops-NotesApp)
+
+A learning project taking a Node.js application from local development to deployment on AWS EC2.
+
+**Highlights**
+- Docker and Docker Compose
+- PostgreSQL integration
+- NGINX reverse proxy
+- EC2 deployment
+- GitHub Actions CI/CD
+
+**Stack:** `Docker` `Docker Compose` `PostgreSQL` `NGINX` `AWS EC2` `GitHub Actions`
+
 ### 🧩 Kubernetes Profile Manager
 
 [Kubernetes-Demo-App-Profile-Manager](https://github.com/ameeradel/Kubernetes-Demo-App-Profile-Manager)
 
 Kubernetes fundamentals project covering Deployments, Services, ConfigMaps, Secrets, pod lifecycle, and service discovery.
-
 ---
 
 ## 🌍 Cloud Experience
