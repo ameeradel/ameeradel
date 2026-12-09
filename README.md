@@ -1,170 +1,149 @@
 <div align="center">
 
-# Hi 👋, I'm Ameer Adel
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Ameer%20Adel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20%26%20Cloud%20Engineer&descSize=20&descAlignY=58" width="100%" />
+
+<a href="https://readme-typing-svg.herokuapp.com">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Cloud+Infrastructure+%26+Automation;AWS+%7C+GCP+%7C+Kubernetes;CI%2FCD+%7C+Terraform+%7C+Observability;Building+and+operating+reliable+systems" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/ameer-adel/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/ameeradel"><img src="https://img.shields.io/badge/GitHub-ameeradel-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:se.ameeradel@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 </div>
 
-### DevOps Engineer | Linux • AWS • Docker • Kubernetes • Terraform • CI/CD • Monitoring
+---
 
-I’m a DevOps Engineer focused on building, deploying, automating, and monitoring cloud-native applications using practical, production-style workflows.
+## 🎯 What I Do
 
-I work across Linux, AWS, Docker, Kubernetes, Terraform, GitHub Actions, NGINX, Prometheus, and Grafana, with a strong focus on reliability, automation, observability, networking, and troubleshooting.
+- ☁️ **Cloud & Infrastructure** — AWS and Google Cloud Platform
+- 🔧 **Infrastructure as Code** — Terraform
+- 🐳 **Containers & Orchestration** — Docker, Kubernetes, K3s
+- 🔄 **CI/CD & Automation** — GitHub Actions
+- 📊 **Monitoring & Observability** — Prometheus, Grafana
+- 🐧 **Systems & Operations** — Linux, NGINX, troubleshooting
+- 🚀 **Cloud Migration** — Modernizing infrastructure and adopting managed/serverless services
 
-Currently open to DevOps, Cloud, and Infrastructure Engineering opportunities.
+## 🚀 Current Focus
+
+- Deepening my AWS architecture knowledge
+- Improving Kubernetes operations and production troubleshooting
+- Building hands-on cloud-native and DevOps projects
+- Strengthening observability, CI/CD, and Infrastructure as Code practices
 
 ---
 
-## 🚀 About Me
+## 🛠️ Tech Stack
 
-- DevOps Engineer based in Cairo, Egypt
-- Hands-on experience with Linux servers, AWS infrastructure, Docker, Kubernetes, CI/CD, and monitoring
-- Built a production-style Kubernetes project using K3s on AWS EC2
-- Experienced in deploying containerized applications, configuring ingress traffic, managing secrets, and monitoring application metrics
-- Strong focus on clean documentation, debugging, automation, and real-world system reliability
+<div align="center">
 
----
+### ☁️ Cloud Platforms
+<img src="https://skillicons.dev/icons?i=aws,gcp" />
 
-## ⚙️ Tech Stack
-
-### 🐧 Linux & Operations
-- Linux Administration
-- Bash
-- SSH
-- Log analysis
-- System troubleshooting
-- Server configuration
-
-### ☁️ Cloud & Infrastructure
-- AWS
-- EC2
-- IAM
-- VPC basics
-- Security Groups
-- ECR
-- Terraform
-- Infrastructure as Code
-
-### 🐳 Containers & Kubernetes
-- Docker
-- Docker Compose
-- Kubernetes
-- K3s
-- Deployments
-- Services
-- Ingress
-- ConfigMaps
-- Secrets
-- Persistent Volumes
-- PVCs
-- ImagePullSecrets
+### 🐳 Containers & Infrastructure
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,linux,nginx" />
 
 ### 🔄 CI/CD & Version Control
-- Git
-- GitHub
-- GitHub Actions
-- CI/CD pipelines
-- Docker image build and push workflows
-- Automated Kubernetes deployments
-- AWS ECR integration
-
-### 🌐 Networking & Traffic Management
-- NGINX
-- NGINX Ingress Controller
-- HTTP/HTTPS flow
-- Reverse Proxy
-- Load Balancing concepts
-- Service Discovery
-- Kubernetes networking
-- Service-to-service communication
+<img src="https://skillicons.dev/icons?i=github,git,githubactions" />
 
 ### 📊 Monitoring & Observability
-- Prometheus
-- Grafana
-- Application metrics
-- ServiceMonitor
-- Health checks
-- Liveness probes
-- Readiness probes
-- Resource requests and limits
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 
-### 🗄️ Databases
-- PostgreSQL
-- Containerized database deployment
-- Persistent storage using PVCs
-- Database connectivity troubleshooting
+</div>
 
 ---
 
-## 🛠 Featured Project
+## 🏆 Featured Projects
 
-## ☸️ Notes API DevOps Platform — K3s on AWS
+### ☸️ [Notes API — DevOps Platform on AWS K3s](https://github.com/ameeradel/notes-api-devops-k3s)
 
-A production-style DevOps project demonstrating how to deploy, operate, monitor, and automate a containerized Node.js API on a Kubernetes cluster running on AWS EC2.
+Production-style deployment of a containerized Node.js API on a K3s cluster hosted on AWS EC2.
 
-This project focuses on real DevOps engineering practices, including infrastructure provisioning, Kubernetes operations, CI/CD automation, ingress traffic routing, monitoring, and troubleshooting.
+**Highlights**
+- Terraform-based AWS infrastructure provisioning
+- Automated K3s cluster bootstrap on EC2
+- Docker image build and private AWS ECR publishing
+- GitHub Actions CI/CD for Kubernetes deployments
+- NGINX Ingress traffic routing
+- Prometheus and Grafana monitoring
 
-### 🔥 Project Highlights
+**Stack:** `AWS` `EC2` `Terraform` `K3s` `Docker` `ECR` `GitHub Actions` `NGINX` `Prometheus` `Grafana`
 
-- Provisioned AWS infrastructure using Terraform
-- Built a 3-node K3s Kubernetes cluster on AWS EC2
-- Configured 1 control-plane node and 2 worker nodes
-- Used Terraform user data / cloud-init for automated K3s bootstrapping
-- Deployed a Node.js Notes API with PostgreSQL
-- Used Kubernetes Deployments, Services, ConfigMaps, Secrets, and PVCs
-- Configured NGINX Ingress Controller for external traffic routing
-- Integrated AWS ECR for private container image hosting
-- Built CI/CD pipeline using GitHub Actions
-- Automated Docker image build, push, and Kubernetes deployment
-- Refreshed Kubernetes imagePullSecret for ECR authentication
-- Implemented health, readiness, and metrics endpoints
-- Configured Prometheus and Grafana monitoring
-- Used ServiceMonitor to scrape application metrics
-- Documented architecture, traffic flow, CI/CD flow, and troubleshooting notes
+### 🔄 [DevOps Notes App](https://github.com/ameeradel/Devops-NotesApp)
 
-### 🧠 What This Project Demonstrates
+A learning project taking a Node.js application from local development to deployment on AWS EC2.
 
-- Real-world Kubernetes deployment workflow
-- Infrastructure as Code using Terraform
-- Kubernetes networking and ingress routing
-- Production-style CI/CD automation
-- AWS ECR and Kubernetes image pull authentication
-- Application observability with Prometheus and Grafana
-- Linux server and Kubernetes troubleshooting
-- Strong understanding of how cloud-native systems work end-to-end
+**Highlights**
+- Docker and Docker Compose
+- PostgreSQL integration
+- NGINX reverse proxy
+- EC2 deployment
+- GitHub Actions CI/CD
 
-👉 Project Repository: [notes-api-devops-k3s](https://github.com/ameeradel/notes-api-devops-k3s)
+**Stack:** `Docker` `Docker Compose` `PostgreSQL` `NGINX` `AWS EC2` `GitHub Actions`
+
+### 🧩 Kubernetes Profile Manager
+
+[Kubernetes-Demo-App-Profile-Manager](https://github.com/ameeradel/Kubernetes-Demo-App-Profile-Manager)
+
+Kubernetes fundamentals project covering Deployments, Services, ConfigMaps, Secrets, pod lifecycle, and service discovery.
 
 ---
 
-## 📂 Other Projects
+## 🌍 Cloud Experience
 
-### 🔥 DevOps Notes App
+Worked on a cloud migration project rebuilding infrastructure on Google Cloud Platform with a serverless-oriented architecture.
 
-Docker-based deployment project using Node.js, PostgreSQL, NGINX, GitHub Actions, and AWS EC2.
-
-👉 Project Repository: [Devops-NotesApp](https://github.com/ameeradel/Devops-NotesApp)
-
-### ☸️ Kubernetes Profile Manager App
-
-Kubernetes fundamentals project demonstrating Deployments, Services, ConfigMaps, Secrets, pod lifecycle behavior, and service discovery.
-
-👉 Project Repository: [Kubernetes-Demo-App-Profile-Manager](https://github.com/ameeradel/Kubernetes-Demo-App-Profile-Manager)
+- Google Cloud Run
+- Cloud SQL (MySQL)
+- Firebase Hosting
+- Secret Manager
+- Redis Cloud
+- GitHub Actions
+- Workload Identity Federation
 
 ---
 
-## 🧠 Engineering Approach
+## 📊 GitHub Stats
 
-- I focus on understanding systems deeply, not just running commands
-- I build projects as production-style simulations
-- I care about reliability, automation, observability, and clean architecture
-- I debug from the root cause, not just the visible symptom
-- I document architecture, traffic flow, CI/CD flow, and troubleshooting steps
-- I treat every project as a chance to build real operational experience
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ameeradel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ameeradel&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ameeradel&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+## 📟 Terminal
 
-- LinkedIn: [linkedin.com/in/ameer-adel](https://www.linkedin.com/in/ameer-adel/)
-- GitHub: [github.com/ameeradel](https://github.com/ameeradel)
-- Email: se.ameeradel@gmail.com
+```bash
+ameeradel@cloud:~$ whoami
+Ameer Adel — DevOps & Cloud Engineer
+
+ameeradel@cloud:~$ focus
+Cloud Infrastructure | Automation | Kubernetes | Reliability
+
+ameeradel@cloud:~$ currently_learning
+AWS Architecture & Kubernetes Operations
+
+ameeradel@cloud:~$ status
+Open to DevOps, Cloud, and Infrastructure Engineering opportunities
+```
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+Feel free to explore my repositories or connect with me.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+
+</div>
