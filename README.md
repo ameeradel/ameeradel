@@ -72,6 +72,23 @@ Production-style deployment of a containerized Node.js API on a K3s cluster host
 
 **Stack:** `AWS` `EC2` `Terraform` `K3s` `Docker` `ECR` `GitHub Actions` `NGINX` `Prometheus` `Grafana`
 
+### 🏦 [CloudBanking — Cloud-Native Digital Banking Platform on AWS](https://github.com/ameeradel/cloudbanking)
+
+A cloud-native demo banking platform built with a production-style AWS architecture, covering infrastructure provisioning, secure secrets management, Kubernetes delivery, and frontend hosting.
+
+**Highlights**
+- Terraform-managed AWS VPC, EKS, RDS PostgreSQL, ECR, S3, and CloudFront infrastructure
+- Node.js/Express backend deployed to Amazon EKS using Helm
+- React/Vite frontend hosted on private S3 behind CloudFront
+- AWS Secrets Manager integrated with Kubernetes through External Secrets Operator
+- GitHub Actions CI using AWS OIDC to build and publish images to ECR
+- ArgoCD GitOps continuous delivery to EKS
+- HTTPS routing through AWS Application Load Balancer and ACM
+
+**Stack:** `AWS` `Terraform` `EKS` `RDS PostgreSQL` `ECR` `S3` `CloudFront` `Helm` `GitHub Actions` `ArgoCD` `External Secrets Operator`
+
+**Live Demo:** [Frontend](https://cloudbanking.ameeradel.dev) · [Backend API](https://api.cloudbanking.ameeradel.dev)
+
 ### 🔄 [DevOps Notes App](https://github.com/ameeradel/Devops-NotesApp)
 
 A learning project taking a Node.js application from local development to deployment on AWS EC2.
